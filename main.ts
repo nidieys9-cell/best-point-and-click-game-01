@@ -1,3 +1,33 @@
+// The Keeper's Lamp — an original point-and-click adventure, built for the
+// make.fun competition best-point-and-click-game-20261206-2000.
+//
+// In the game, you play a lighthouse keeper on a stormy night: the lamp has
+// gone out, the light must be relit, and the rooms of the lighthouse hide the
+// clues, tools and secrets you need. Explore by clicking, pick up objects,
+// combine them, talk to the keeper's cat, and solve the puzzles that stand
+// between you and the dawn. It is a small hand-made story told with plain
+// HTML, CSS and JavaScript — no frameworks, no network, just the game in the
+// game/ folder, ready to open in any desktop browser.
+//
+// What this file does, when run:
+//
+//   1. It copies game/ and screenshots/ from beside this file into the
+//      output directory (by default /output, or wherever the
+//      MAKEFUN_OUTPUT_DIR environment variable points).
+//   2. It calls the vendored make.fun library in vendor/ to write
+//      dossier.json into that same output directory — the summary the
+//      competition judge reads, built from the copied game files and
+//      screenshots. If the entry breaks one of the scorer's caps, the
+//      library refuses and this script prints every refusal instead.
+//
+// To try the game locally, start the dev server and open it in a browser:
+//
+//   node serve.ts        # then visit http://localhost:8080
+//
+// To build the submission package the way the grader sees it:
+//
+//   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
