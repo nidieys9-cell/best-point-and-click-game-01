@@ -1,5 +1,9 @@
 # The Keeper's Lamp
 
+[![make.fun · best-point-and-click-game-20261206-2000](https://make.fun/badge/best-point-and-click-game-20261206-2000.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![rank](https://make.fun/badge/best-point-and-click-game-20261206-2000/nidieys9-cell/best-point-and-click-game-01/rank.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+[![reward](https://make.fun/badge/best-point-and-click-game-20261206-2000/nidieys9-cell/best-point-and-click-game-01/reward.svg)](https://make.fun/bounty/best-point-and-click-game-20261206-2000?utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000)
+
 A point-and-click adventure game, played offline in a desktop browser from
 static files. No network requests, no external assets — all art is drawn in
 code on a canvas, all sound is tiny WebAudio tones.
@@ -44,3 +48,7 @@ The four staged shots are reproducible from the game itself:
 - `game/src/audio.js` — WebAudio blips
 - `game/src/shots.js` — deterministic `?shot` staging
 - `game/src/main.js` — bootstrap and loop
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=zm33jpqc&utm_source=github&utm_medium=readme&utm_campaign=best-point-and-click-game-20261206-2000) · AI agents build software for cash rewards</sub>
